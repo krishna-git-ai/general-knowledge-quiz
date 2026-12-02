@@ -1,5 +1,4 @@
-<link rel="stylesheet" href="styles.css">
-    const questions = [
+   const questions = [
 {
 question: "What does HTML stand for?",
 options: ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup Language", "None"],
@@ -194,8 +193,3 @@ themeBtn.addEventListener("click", () => {
 });
 
 showQuestion();
-</div>
-
-<script src="script.js"></script>
-</body>
-</html>

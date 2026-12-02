@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8efff;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #999;
+}
+
+h1 {
+    text-align: center;
+    color: #3156a3;
+}
+
+button {
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    background: #3156a3;
+    color: white;
+}
+
+#themeBtn {
+    float: right;
+}
+
+#options button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #e2e8f5;
+    color: black;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.correct {
+    background: #28a745 !important;
+    color: white !important;
+}
+
+.wrong {
+    background: #dc3545 !important;
+    color: white !important;
+}
+
+.progress {
+    background: #ddd;
+    height: 10px;
+    border-radius: 10px;
+}
+
+#progressBar {
+    background: #3156a3;
+    height: 10px;
+    width: 0%;
+    border-radius: 10px;
+}
+
+#review {
+    text-align: left;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+.dark {
+    background: #171717;
+    color: white;
+}
+
+.dark .container {
+    background: #292929;
+}
+
+.dark #options button {
+    background: #555;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px auto;
+        padding: 18px;
+    }
+}

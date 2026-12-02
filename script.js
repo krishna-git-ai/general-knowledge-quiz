@@ -1,4 +1,5 @@
-const questions = [
+<link rel="stylesheet" href="styles.css">
+    const questions = [
 {
 question: "What does HTML stand for?",
 options: ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup Language", "None"],
@@ -182,7 +183,9 @@ if (localStorage.getItem("theme") === "dark") {
 
 themeBtn.addEventListener("click", () => {
     document.body.classList.toggle("dark");
-
+    
+<script src="script.js"></script>
+                          
     const isDark = document.body.classList.contains("dark");
 
     localStorage.setItem("theme", isDark ? "dark" : "light");
@@ -191,3 +194,8 @@ themeBtn.addEventListener("click", () => {
 });
 
 showQuestion();
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
